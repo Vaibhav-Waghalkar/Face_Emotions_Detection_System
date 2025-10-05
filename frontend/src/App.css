@@ -1,0 +1,81 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  padding: 24px;
+  background: #f7f7f9;
+  color: #222;
+}
+
+.App h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.video-container {
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.webcam {
+  border-radius: 6px;
+  border: 2px solid #e6e6ef;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.App h2 {
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+
+/* emotion scores UI */
+.scores-container {
+  margin-top: 20px;
+  width: 300px;
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+  font-family: monospace;
+}
+
+.score-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.score-item span:first-child {
+  width: 70px;
+  text-align: right;
+  margin-right: 10px;
+}
+
+.score-bar-container {
+  flex-grow: 1;
+  height: 10px;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.score-bar {
+  height: 100%;
+  background-color: #4CAF50;
+  border-radius: 5px;
+  transition: width 0.3s ease-in-out;
+}
+
+.score-item span:last-child {
+  width: 50px;
+  text-align: left;
+  margin-left: 10px;
+}
